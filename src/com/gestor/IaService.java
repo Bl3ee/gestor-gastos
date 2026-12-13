@@ -1,4 +1,4 @@
-package com.ejemplo;
+package com.gestor;
 
 import java.net.URI;
 import java.net.http.HttpClient;
