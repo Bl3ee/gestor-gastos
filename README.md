@@ -20,4 +20,4 @@ Una aplicación de línea de comandos (CLI) desarrollada en **Java** para regist
 
 1. Clona este repositorio:
    ```bash
-   git clone https://github.com/TU_USUARIO/gestor-gastos.git
+git clone https://github.com/B13ee/gestor-gastos.git
